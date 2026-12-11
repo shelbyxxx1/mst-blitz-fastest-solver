@@ -9,11 +9,10 @@ def solve(data):
     if vertex_count == 1:
         return 0
 
-    edges = [
-        (values[index + 2], values[index], values[index + 1])
-        for index in range(2, edge_count * 3 + 2, 3)
-        if values[index] != values[index + 1]
-    ]
+    weights = values[4::3]
+    us = values[2::3]
+    vs = values[3::3]
+    edges = [(weight, first, second) for weight, first, second in zip(weights, us, vs) if first != second]
     edges.sort()
 
     parent = [-1] * vertex_count
