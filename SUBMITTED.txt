@@ -1,0 +1,3 @@
+submission: 01a26305-0c85-771c-b661-e64c9fc7a32d
+competition: u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa
+commit: 8aa91792544be61449769fd24dc5e74a3b788262
